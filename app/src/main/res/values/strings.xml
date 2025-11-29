@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ImageViewerActivity</string>
+    <string name="img_desc">Gallery image</string>
+    <string name="prev">Backward</string>
+    <string name="next">Forward</string>
+    <string name="counter">%1$d / %2$d</string>
+</resources>
